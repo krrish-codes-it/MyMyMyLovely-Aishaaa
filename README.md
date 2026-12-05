@@ -1,8 +1,8 @@
-# ✨ meri pyaari Aishaaa — ASCII Portraits & Live ASCII Videos
+# ✨ MyMyMyLovely-Aishaaa — ASCII Portraits & Live ASCII Videos
 
-🌐 **Live Site:** https://meri-pyaari-aishaaa.vercel.app
+🌐 **Live Site:** https://mymymylovely-aishaaa.vercel.app
 
-Interactive, mobile-optimized **Animated ASCII Portrait & Live Video-to-ASCII** web compilation featuring **10 portraits** and **4 MP4 videos**, with continuous background music (*Saiyaara Reprise*), real-time color ASCII / split-screen playback, and an ASCII Text exporter.
+Interactive, mobile-optimized **Animated ASCII Portrait & Live Video-to-ASCII** web compilation featuring **10 portraits** and **5 MP4 videos**, with continuous background music (*Saiyaara Reprise*), real-time color ASCII / split-screen playback, and an ASCII Text exporter.
 
 ---
 
@@ -10,12 +10,12 @@ Interactive, mobile-optimized **Animated ASCII Portrait & Live Video-to-ASCII** 
 
 - **10 Animated ASCII Portraits (`Photos 10`):**
   Every photo renders full-frame (zero black clipping) with decoding reveal, breathing, blinking, eye-tracking, hair wind, and cursor/touch ripples.
-- **4 Live MP4-to-ASCII Videos (`Videos 4`):**
+- **5 Live MP4-to-ASCII Videos (`Videos 5`):**
   - Universal H.264 + AAC fast-start MP4 videos rendered in **real-time colored ASCII on `<canvas>`** at 60 FPS using precomputed 4096-color lookup tables and zero-allocation typed-array bucketing.
   - Switch seamlessly between **ASCII**, **Split** (half ASCII / half original), and **Video** modes with seek, play/pause, and sound controls.
 - **Smart Dual Audio:**
   - *Saiyaara Reprise* plays automatically in **Photos** mode and on silent video clips (`V1`, `V2`).
-  - Videos with their own songs (`V3`, `V4`) automatically pause BGM so two tracks never overlap.
+  - Videos with their own songs (`V3`–`V5`) automatically pause BGM so two tracks never overlap.
 - **Laptop + Android/iOS Mobile Ready:**
   Adaptive DPR, responsive mobile grid, zero-filter two-pass bloom, and custom photo/video upload (`+`).
 - **ASCII Text Version (`</>`):**
@@ -27,8 +27,8 @@ Interactive, mobile-optimized **Animated ASCII Portrait & Live Video-to-ASCII** 
 
 | Action | Effect |
 |---|---|
-| `Photos 10` / `Videos 4` (or `V`) | Switch between Photo Portraits & Live MP4 ASCII Videos |
-| `1`–`10` / `V1`–`V4` / `‹` `›` / `←` `→` | Switch between items |
+| `Photos 10` / `Videos 5` (or `V`) | Switch between Photo Portraits & Live MP4 ASCII Videos |
+| `1`–`10` / `V1`–`V5` / `‹` `›` / `←` `→` | Switch between items |
 | `ASCII` / `Split` / `Video` | Toggle live video display style |
 | `♪` button | Play / pause background or video music |
 | `</>` (`Text`) button | View, copy, or download ASCII text version |

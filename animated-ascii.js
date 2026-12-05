@@ -1,8 +1,8 @@
 /*
- * meri pyaari Aishaaa — Animated ASCII Portraits & Live ASCII Video Engine
+ * MyMyMyLovely-Aishaaa — Animated ASCII Portraits & Live ASCII Video Engine
  * -------------------------------------------------------------------------
  * - Photos Mode (10): Animated ASCII portraits with blinking, gaze, hair wind & ripples
- * - Videos Mode (8): Zero-allocation 60 FPS live MP4-to-ASCII renderer (ASCII / Split / Video)
+ * - Videos Mode (5): Zero-allocation 60 FPS live MP4-to-ASCII renderer (ASCII / Split / Video)
  * - Smart Audio: Saiyaara Reprise for Photos & silent clips; native audio for sound videos
  * - Desktop + Android/iOS Mobile optimized + ASCII Text Version exporter
  */
@@ -1333,8 +1333,8 @@
       const blob = new Blob([txt], { type: "text/plain;charset=utf-8" });
       const a = document.createElement("a");
       a.download = mode === "videos"
-        ? `meri-pyaari-aishaaa-video-${activeVideoIdx + 1}.txt`
-        : `meri-pyaari-aishaaa-picture-${activePhotoIdx + 1}.txt`;
+        ? `mymymylovely-aishaaa-video-${activeVideoIdx + 1}.txt`
+        : `mymymylovely-aishaaa-picture-${activePhotoIdx + 1}.txt`;
       a.href = URL.createObjectURL(blob);
       a.click();
       setTimeout(() => URL.revokeObjectURL(a.href), 1000);
@@ -1395,8 +1395,8 @@
     out.getContext("2d").drawImage(canvas, 0, 0, out.width, out.height, 0, 0, out.width, out.height);
     const a = document.createElement("a");
     a.download = mode === "videos"
-      ? `meri-pyaari-aishaaa-video-${activeVideoIdx + 1}.png`
-      : `meri-pyaari-aishaaa-picture-${activePhotoIdx + 1}.png`;
+      ? `mymymylovely-aishaaa-video-${activeVideoIdx + 1}.png`
+      : `mymymylovely-aishaaa-picture-${activePhotoIdx + 1}.png`;
     a.href = out.toDataURL("image/png");
     a.click();
   }
