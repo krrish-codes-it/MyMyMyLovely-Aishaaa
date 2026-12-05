@@ -301,7 +301,7 @@ html, body {
     gap: 4px;
   }
   .section-tabs.videos-grid {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(6, 1fr);
   }
   .section-btn {
     padding: 4px 2px;
