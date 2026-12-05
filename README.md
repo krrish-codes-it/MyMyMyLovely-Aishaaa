@@ -1,5 +1,7 @@
 # ✨ meri pyaari Aishaaa — ASCII Portraits & Live ASCII Videos
 
+🌐 **Live Site:** https://meri-pyaari-aishaaa.vercel.app
+
 Interactive, mobile-optimized **Animated ASCII Portrait & Live Video-to-ASCII** web compilation featuring **10 portraits** and **8 MP4 videos**, with continuous background music (*Saiyaara Reprise*), real-time color ASCII / split-screen playback, and an ASCII Text exporter.
 
 ---
