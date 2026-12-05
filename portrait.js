@@ -1,5 +1,5 @@
 // Settings for your portrait & video compilation.
-// Photos (1..10) + Videos (1..8) for meri pyaari Aishaaa.
+// Photos (1..10) + Videos (1..6) for meri pyaari Aishaaa.
 window.PORTRAIT_GALLERY = [
   {
     id: 1, label: "Picture 1", shortLabel: "1", title: "Aisha — Drive Portrait",
@@ -122,14 +122,12 @@ window.PORTRAIT_GALLERY = [
 ];
 
 window.VIDEO_GALLERY = [
-  { id: 1, label: "Video 1", shortLabel: "V1", title: "Aapka Zikr, Meri Muskurahat", src: "videos/vid1.mp4?v=1", hasAudio: true },
-  { id: 2, label: "Video 2", shortLabel: "V2", title: "Sparkle Smile", src: "videos/vid2.mp4?v=1", hasAudio: false },
-  { id: 3, label: "Video 3", shortLabel: "V3", title: "Pink Lilies Moment", src: "videos/vid3.mp4?v=1", hasAudio: false },
-  { id: 4, label: "Video 4", shortLabel: "V4", title: "Sunlit Expressions", src: "videos/vid4.mp4?v=1", hasAudio: true },
-  { id: 5, label: "Video 5", shortLabel: "V5", title: "School Memories I", src: "videos/vid5.mp4?v=1", hasAudio: true },
-  { id: 6, label: "Video 6", shortLabel: "V6", title: "Nothing's Gonna Change I", src: "videos/vid6.mp4?v=1", hasAudio: true },
-  { id: 7, label: "Video 7", shortLabel: "V7", title: "Nothing's Gonna Change II", src: "videos/vid7.mp4?v=1", hasAudio: true },
-  { id: 8, label: "Video 8", shortLabel: "V8", title: "Blooming Flowers", src: "videos/vid8.mp4?v=1", hasAudio: true }
+  { id: 1, label: "Video 1", shortLabel: "V1", title: "Aapka Zikr, Meri Muskurahat", src: "videos/vid1.mp4?v=2", hasAudio: true },
+  { id: 2, label: "Video 2", shortLabel: "V2", title: "Sparkle Smile", src: "videos/vid2.mp4?v=2", hasAudio: false },
+  { id: 3, label: "Video 3", shortLabel: "V3", title: "Pink Lilies Moment", src: "videos/vid3.mp4?v=2", hasAudio: false },
+  { id: 4, label: "Video 4", shortLabel: "V4", title: "Sunlit Expressions", src: "videos/vid4.mp4?v=2", hasAudio: true },
+  { id: 5, label: "Video 5", shortLabel: "V5", title: "School Memories", src: "videos/vid5.mp4?v=2", hasAudio: true },
+  { id: 6, label: "Video 6", shortLabel: "V6", title: "Blooming Flowers", src: "videos/vid6.mp4?v=2", hasAudio: true }
 ];
 
 window.PORTRAIT_SETTINGS = window.PORTRAIT_GALLERY[0].settings;
