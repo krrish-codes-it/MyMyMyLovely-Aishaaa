@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#050506" />
+  <title>meri pyaari Aishaaa — ASCII Portraits &amp; Videos</title>
+  <meta name="description" content="meri pyaari Aishaaa — 10 Animated ASCII Portraits & 8 Live ASCII Videos compilation with Saiyaara Reprise background music, mobile 60 FPS & ASCII Text viewer." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050506'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='monospace' font-size='34' fill='%23ff7eb6'%3EA%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <audio id="bgMusic" src="audio/saiyaara-reprise.mp3" autoplay preload="auto" loop playsinline></audio>
+  <video id="asciiVideo" playsinline webkit-playsinline loop muted preload="metadata" crossorigin="anonymous" hidden></video>
+
+  <header id="topbar" aria-label="Gallery mode, sections, and controls">
+    <div class="brand" title="meri pyaari Aishaaa">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span class="brand-name">meri pyaari Aishaaa</span>
+    </div>
+
+    <div id="modeTabs" class="mode-tabs" role="tablist" aria-label="Media mode">
+      <button type="button" class="mode-btn active" data-mode="photos" role="tab" aria-selected="true">Photos <span class="mode-count">10</span></button>
+      <button type="button" class="mode-btn" data-mode="videos" role="tab" aria-selected="false">Videos <span class="mode-count">8</span></button>
+    </div>
+
+    <nav id="sectionTabs" class="section-tabs" aria-label="Select item"></nav>
+
+    <div class="toolbar-actions">
+      <button type="button" id="btnMusic" class="tool-btn music-btn" title="Toggle background music" aria-label="Toggle music">
+        <span class="music-icon" aria-hidden="true">♪</span>
+        <span id="musicLabel" class="tool-text">Music</span>
+      </button>
+      <button type="button" id="btnText" class="tool-btn" title="View / Copy ASCII Text version" aria-label="ASCII Text version">
+        <span class="tool-icon" aria-hidden="true">&lt;/&gt;</span>
+        <span class="tool-text">Text</span>
+      </button>
+      <button type="button" id="btnTheme" class="tool-btn" title="Switch Dark / Paper theme (T)" aria-label="Toggle theme">
+        <span class="tool-icon" aria-hidden="true">◐</span>
+        <span class="tool-text">Theme</span>
+      </button>
+      <button type="button" id="btnReplay" class="tool-btn" title="Replay (R)" aria-label="Replay">
+        <span class="tool-icon" aria-hidden="true">↻</span>
+      </button>
+      <label class="tool-btn upload-btn" title="Upload custom photo or MP4 video" aria-label="Upload photo or video">
+        <input id="picker" type="file" accept="image/*,video/*" hidden />
+        <span class="tool-icon" aria-hidden="true">+</span>
+      </label>
+      <button type="button" id="btnSave" class="tool-btn" title="Save frame as PNG (S)" aria-label="Save PNG">
+        <span class="tool-icon" aria-hidden="true">↓</span>
+      </button>
+    </div>
+  </header>
+
+  <canvas id="portrait" aria-label="Animated ASCII portrait and video canvas"></canvas>
+
+  <!-- Video Playback Bar (shown only in Videos mode) -->
+  <div id="videoControls" hidden aria-label="Video ASCII controls">
+    <button type="button" id="btnVidPlay" class="vctrl-btn" aria-label="Play or pause video">⏸</button>
+    <button type="button" id="btnVidMute" class="vctrl-btn" aria-label="Mute or unmute video sound">🔊</button>
+    <input id="videoSeek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Seek video" />
+    <span id="videoTime">0:00 / 0:00</span>
+    <button type="button" id="btnVidStyle" class="vctrl-btn style-pill" title="Switch ASCII / Split / Video">ASCII</button>
+  </div>
+
+  <!-- Shown only if no media loaded -->
+  <div id="welcome" hidden>
+    <h1>meri pyaari Aishaaa</h1>
+    <p>Turn any photo or MP4 video into living ASCII art.<br />
+       Everything runs right on your device.</p>
+    <label class="button">Choose a photo or video<input id="welcomePicker" type="file" accept="image/*,video/*" hidden /></label>
+    <p class="small">or drop a file anywhere on this page</p>
+  </div>
+
+  <!-- ASCII Text Version Modal -->
+  <div id="textModal" hidden role="dialog" aria-modal="true" aria-labelledby="textModalTitle">
+    <div class="text-modal-card">
+      <div class="text-modal-head">
+        <span id="textModalTitle">ASCII Text Version</span>
+        <div class="text-modal-btns">
+          <button type="button" id="btnCopyText" class="modal-btn primary">Copy ASCII</button>
+          <button type="button" id="btnDownloadText" class="modal-btn">Save .txt</button>
+          <button type="button" id="btnCloseText" class="modal-btn" aria-label="Close">✕</button>
+        </div>
+      </div>
+      <pre id="asciiTextOutput" tabindex="0"></pre>
+    </div>
+  </div>
+
+  <div id="toast" hidden></div>
+
+  <script src="portrait.js"></script>
+  <script src="my-portrait.js" onerror="this.remove()"></script>
+  <script src="animated-ascii.js"></script>
+</body>
+</html>
